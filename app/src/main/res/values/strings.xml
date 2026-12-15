@@ -1,0 +1,80 @@
+<resources>
+    <string name="app_name">净空擦除</string>
+    <string name="app_subtitle">剩余存储空间安全覆写终端</string>
+    <string name="nav_console">擦除台</string>
+    <string name="nav_presale">卖机向导</string>
+    <string name="nav_history">记录与设置</string>
+
+    <!-- Pre-Sale Wizard & Risk Assessment -->
+    <string name="presale_score_title">卖机防恢复安全评分</string>
+    <string name="presale_diagnostics_title">设备自动安全体检</string>
+    <string name="presale_wizard_title">卖机前四阶段标准流程</string>
+    <string name="presale_checklist_title">卖机前必查清单</string>
+    <string name="presale_apply_preset">一键配置卖机推荐方案并前往擦除</string>
+    <string name="presale_reset_checklist">重置清单</string>
+    <string name="presale_refresh_audit">重新体检</string>
+    <string name="presale_honest_note_title">为什么需要「先重置、再覆写」？</string>
+    <string name="presale_honest_note_body">现代 Android 闪存带有磨损均衡机制，单纯软件覆写无法保证 100% 物理命中每一块备用闪存；先执行系统「恢复出厂设置」销毁硬件文件加密密钥（FBE），再开机覆写 2 轮全部剩余空间，才能将二手转卖时的数据恢复风险降至最低。</string>
+
+    <!-- Status / Phases -->
+    <string name="phase_idle">就绪待命</string>
+    <string name="phase_preparing">初始化覆写区…</string>
+    <string name="phase_writing">正在高速覆写</string>
+    <string name="phase_syncing">强制落盘同步中…</string>
+    <string name="phase_cleaning">清理临时覆写块…</string>
+    <string name="phase_paused">已暂停</string>
+    <string name="phase_completed">擦除完成</string>
+    <string name="phase_stopped">已安全中止</string>
+    <string name="phase_error">写入受阻</string>
+
+    <!-- Actions -->
+    <string name="action_start">开始反复擦除</string>
+    <string name="action_pause">暂停</string>
+    <string name="action_resume">继续擦除</string>
+    <string name="action_stop">停止并释放空间</string>
+    <string name="action_refresh">刷新存储状态</string>
+    <string name="action_clean_residual">清理残留覆写文件</string>
+    <string name="action_clear_history">清空记录</string>
+    <string name="action_confirm">确认开始</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_toggle_theme">切换明暗主题</string>
+
+    <!-- Metrics -->
+    <string name="metric_current_speed">实时速度</string>
+    <string name="metric_avg_speed">平均速度</string>
+    <string name="metric_peak_speed">峰值速度</string>
+    <string name="metric_elapsed">已耗时</string>
+    <string name="metric_eta">预计剩余</string>
+    <string name="metric_written">本轮已写</string>
+    <string name="metric_total_written">累计覆写</string>
+    <string name="chart_title">实时写入速率曲线</string>
+    <string name="storage_title">设备存储空间分布</string>
+    <string name="storage_used">已用空间</string>
+    <string name="storage_wipe_buffer">覆写占用</string>
+    <string name="storage_free">剩余可用</string>
+
+    <!-- Config -->
+    <string name="config_passes_title">反复擦除轮数</string>
+    <string name="config_pattern_title">覆写数据模式</string>
+    <string name="config_scope_title">单轮擦除范围</string>
+    <string name="scope_full_free">全部剩余空间</string>
+    <string name="scope_custom_cap">限定容量测试</string>
+
+    <!-- Confirm Dialog -->
+    <string name="confirm_title">确认开始擦除剩余空间？</string>
+    <string name="confirm_body">本工具仅向手机当前的“剩余空白空间”写入临时覆写文件并自动删除，不会删除您现有的照片、应用或个人文件。\n\n擦除期间剩余空间会被临时占满并在每轮结束后立即释放，建议保持屏幕常亮并连接电源。</string>
+
+    <!-- Settings & History -->
+    <string name="history_section_title">历史擦除记录</string>
+    <string name="history_empty_title">暂无擦除记录</string>
+    <string name="history_empty_desc">完成或中止一次存储空间覆写后，速度与耗时统计将自动保存在这里。</string>
+    <string name="settings_section_title">擦除引擎参数</string>
+    <string name="setting_reserve_title">安全保留空间</string>
+    <string name="setting_reserve_desc">每轮写满时为系统预留的安全余量，防止系统因空间归零而卡顿</string>
+    <string name="setting_fsync_title">强制落盘同步 (fsync)</string>
+    <string name="setting_fsync_desc">每块写入完成后强制刷新缓存至闪存，提升覆写可靠性（速度略降）</string>
+    <string name="setting_keep_screen_on_title">擦除时保持屏幕常亮</string>
+    <string name="setting_keep_screen_on_desc">防止锁屏导致系统限制后台 I/O 写入速率</string>
+    <string name="setting_info_title">工作原理与安全说明</string>
+    <string name="setting_info_body">Android 应用无需敏感存储权限即可在其内部缓存区（与用户数据同处 /data 分区）执行剩余空间覆写。每轮写入完成后会自动调用同步并彻底删除临时块文件；若任务异常中断，下次打开应用时也会自动检测并释放残留空间。</string>
+</resources>

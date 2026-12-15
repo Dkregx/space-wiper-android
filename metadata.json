@@ -1,0 +1,6 @@
+{
+  "name": "净空擦除",
+  "description": "安全反复覆写手机剩余存储空间的工具，实时监控写入速度、速率曲线与擦除进度。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
